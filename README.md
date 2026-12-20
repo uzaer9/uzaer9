@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:1abc9c&amp;height=200&amp;section=header&amp;text=Hey%20There,%20I'm%20Uzair%20Attar&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Software%20Engineer%20@%20Coditation%20|%20AI%20%26%20Data%20Science&amp;descAlignY=55&amp;descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,100:1abc9c&amp;height=200&amp;section=header&amp;text=Hey%20There,%20I'm%20Uzair%20Attar&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Software%20Engineer%20@%20Coditation%20|%20AI%20and%20Data%20Science&amp;descAlignY=55&amp;descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=1ABC9C&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Software+Engineer+%40+Coditation+Systems;Building+with+Agentic+AI+%26+MCP;Python+%7C+Java+%7C+React+%7C+Django+%7C+Flask;Turning+Ideas+Into+Intelligent+Software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=900&amp;color=1ABC9C&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineer+%40+Coditation+Systems;Building+with+Agentic+AI+%26+MCP;Python+%7C+Java+%7C+React+%7C+Django+%7C+Flask;Turning+Ideas+Into+Intelligent+Software;Always+Learning%2C+Always+Shipping+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
@@ -10,6 +10,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uzairattar/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uzairattar209@gmail.com)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/uzairattar)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=uzaer9&style=for-the-badge&color=1abc9c&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/uzaer9?style=for-the-badge&color=0e75b6&labelColor=1a1a2e)
 
 </div>
 
@@ -44,32 +49,20 @@ class UzairAttar:
 <div align="center">
 
 **Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark" />
 
 **Frameworks & Web**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+<br/>
+<img src="https://skillicons.dev/icons?i=react,django,flask,fastapi,nodejs&theme=dark" />
 
 **AI / Data Science**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,opencv&theme=dark" />
 
-![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=OpenAI&logoColor=white)
-![Data Science](https://img.shields.io/badge/Data_Science-FF6F00?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![ML](https://img.shields.io/badge/Machine_Learning-00979D?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Lifelong Learner](https://img.shields.io/badge/Lifelong-Learner-1ABC9C?style=for-the-badge&logo=readthedocs&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+**Tools & Platforms**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux&theme=dark" />
 
 </div>
 
@@ -96,9 +89,25 @@ class UzairAttar:
 <img height="165em" src="https://github-readme-stats.vercel.app/api?username=uzaer9&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true" />
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uzaer9&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=uzaer9&amp;theme=tokyonight&amp;hide_border=true" width="48%"/>
+<br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uzaer9&theme=tokyonight" width="100%" />
+<img src="https://streak-stats.demolab.com/?user=uzaer9&amp;theme=tokyonight&amp;hide_border=true" width="70%"/>
+
+<br/><br/>
+
+### 📈 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=uzaer9&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;bg_color=00000000" width="100%"/>
+
+</div>
+
+<br/>
+
+## 🏆 Trophy Case
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=uzaer9&amp;theme=tokyonight&amp;no-frame=true&amp;row=1&amp;column=7&amp;margin-w=8&amp;margin-h=8" />
 
 </div>
 
@@ -130,6 +139,20 @@ class UzairAttar:
 
 <br/>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uzaer9/uzaer9/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uzaer9/uzaer9/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/uzaer9/uzaer9/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+</div>
+
+<br/>
+
 ## 📫 Let's Connect
 
 <div align="center">
@@ -144,8 +167,6 @@ class UzairAttar:
 
 > *"Your future is created by what you do today, not tomorrow."*
 
-<img src="https://komarev.com/ghpvc/?username=uzaer9&amp;label=Profile%20Views&amp;color=1abc9c&amp;style=flat" alt="Profile Views" />
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1abc9c,100:0e75b6&amp;height=100&amp;section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1abc9c,100:0e75b6&amp;height=120&amp;section=footer" width="100%"/>
